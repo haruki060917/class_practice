@@ -1,4 +1,4 @@
-msg = 'Hello, GitHub!'
+msg = 'GitHub!'
 print(msg)
 a = 5
 b = 7
